@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aura Coffee — уютная кофейня в центре города. Свежая обжарка, авторские напитки и десерты. Забронируйте столик онлайн.">
+  <meta name="theme-color" content="#e3e6e1">
+  <title>Aura Coffee — кофе, в котором есть время</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Aura Coffee — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M13 24.5c2.2 2 4.4 3 7 3s4.8-1 7-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M15 12.5c0 3.5 1.8 5 5 5s5-1.5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M20 17.5V24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">AURA <small>COFFEE</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a class="nav__link" href="#about">О нас</a>
+        <a class="nav__link" href="#menu">Меню</a>
+        <a class="nav__link" href="#gallery">Атмосфера</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+        <a class="btn btn--small nav__cta" href="#booking">Забронировать</a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 00 / Кофейня в центре города · с 2018 года</p>
+          <h1 class="hero__title">Кофе,<br>в котором <em>есть время</em></h1>
+          <p class="hero__text">
+            Обжариваем зерно каждую неделю, варим медленно и оставляем место для разговоров.
+            Загляните на утренний флэт уайт или задержитесь на весь день.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#menu">Смотреть меню</a>
+            <a class="btn btn--outline" href="#booking">Забронировать стол</a>
+          </div>
+          <ul class="hero__stats" aria-label="Коротко о нас">
+            <li><strong>12</strong><span>моносортов</span></li>
+            <li><strong>7 дней</strong><span>свежесть обжарки</span></li>
+            <li><strong>4,9 ★</strong><span>оценка гостей</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__frame">
+            <img
+              src="assets/hero.jpg"
+              alt="Уютный интерьер кофейни Aura Coffee с тёплым светом"
+              width="1100" height="1400" fetchpriority="high">
+          </div>
+          <div class="hero__note"><span>Ежедневно</span><strong>08:00 — 22:00</strong></div>
+        </div>
+      </div>
+      <div class="container hero__scroll">
+        <a href="#about" class="scroll-hint"><span class="scroll-hint__line" aria-hidden="true"></span> Листайте вниз</a>
+      </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 01 / Наша философия</p>
+          <h2 class="section__title">Не просто кофе.<br><em>Небольшая пауза в городе</em></h2>
+          <p class="section__lead">
+            Мы верим, что хороший день начинается не с спешки, а с чашки, которую не хочется допивать быстро.
+            Поэтому в Aura Coffee всё — от зерна до музыки — настроено на неторопливый ритм.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M6 20c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 23h24M10 27h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="17" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <span class="feature-card__num">01</span>
+            <h3>Свежее зерно</h3>
+            <p>Работаем с независимыми обжарщиками и заказываем маленькие партии, чтобы в чашке всегда была живая ароматика.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M7 11h15v9a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6v-9Z" stroke="currentColor" stroke-width="1.6"/><path d="M22 13h2.5a3.5 3.5 0 0 1 0 7H22M11 7c0 1.5 1 2 1 4M17 7c0 1.5 1 2 1 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <span class="feature-card__num">02</span>
+            <h3>Авторские рецепты</h3>
+            <p>Собственные сиропы, сезонные спешлаты и десерты, которые придумывает наш шеф-бариста вместе с пекарем.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M5 15 16 6l11 9v11a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 27v-8h6v8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="feature-card__num">03</span>
+            <h3>Место для встреч</h3>
+            <p>Мягкие диваны, большие окна, тихая музыка и розетки у каждого столика — удобно и для работы, и для разговора.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Меню -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 02 / Что у нас пьют</p>
+            <h2 class="section__title">Меню <em>на каждый день</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Фильтр меню">
+            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Всё</button>
+            <button class="filter" type="button" data-filter="coffee" aria-pressed="false">Кофе</button>
+            <button class="filter" type="button" data-filter="tea" aria-pressed="false">Чай и напитки</button>
+            <button class="filter" type="button" data-filter="dessert" aria-pressed="false">Десерты</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-item reveal" data-category="coffee">
+            <div class="menu-item__image">
+              <img src="assets/menu-flat-white.jpg" alt="Флэт уайт" loading="lazy" width="700" height="520">
+              <span class="menu-item__tag">Хит</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Флэт уайт</h3><span class="menu-item__price">290 ₽</span></div>
+              <p>Двойной эспрессо и бархатное микрофоам-молоко. Плотный, мягкий, без лишней сладости.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="coffee">
+            <div class="menu-item__image">
+              <img src="assets/menu-cappuccino.jpg" alt="Капучино Аура" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Капучино «Аура»</h3><span class="menu-item__price">320 ₽</span></div>
+              <p>Наша подпись: ореховый сироп домашнего приготовления и щепотка корицы.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="coffee">
+            <div class="menu-item__image">
+              <img src="assets/menu-raf.jpg" alt="Раф с солёной карамелью" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Раф с солёной карамелью</h3><span class="menu-item__price">360 ₽</span></div>
+              <p>Сливки, солёная карамель и эспрессо на основе Эфиопии. Десерт в чашке.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="coffee">
+            <div class="menu-item__image">
+              <img src="assets/menu-pourover.jpg" alt="Фильтр-кофе пур-овер" loading="lazy" width="700" height="520">
+              <span class="menu-item__tag">Альтернатива</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Пур-овер · Эфиопия</h3><span class="menu-item__price">340 ₽</span></div>
+              <p>Моносорт ручной заварки: жасмин, цитрус и светлая ягодная сладость.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="tea">
+            <div class="menu-item__image">
+              <img src="assets/menu-matcha.jpg" alt="Матча латте" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Матча латте</h3><span class="menu-item__price">330 ₽</span></div>
+              <p>Церемониальная матча из Удзи на овсяном молоке, взбитая вручную.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="tea">
+            <div class="menu-item__image">
+              <img src="assets/menu-chocolate.jpg" alt="Горячий шоколад" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Горячий шоколад «Тёмный»</h3><span class="menu-item__price">310 ₽</span></div>
+              <p>72% какао, тёплые сливки и морская соль. Для тех, кто хочет чего-то уютнее кофе.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__image">
+              <img src="assets/menu-cheesecake.jpg" alt="Чизкейк Нью-Йорк" loading="lazy" width="700" height="520">
+              <span class="menu-item__tag">Хит</span>
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Чизкейк «Нью-Йорк»</h3><span class="menu-item__price">340 ₽</span></div>
+              <p>Нежная основа, песочное дно и ягодный соус, который меняется по сезону.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__image">
+              <img src="assets/menu-croissant.jpg" alt="Десерты собственной пекарни" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Круассан с миндалём</h3><span class="menu-item__price">260 ₽</span></div>
+              <p>Слоёное тесто 72 часа подъёма, миндальный крем и хрустящая посыпка.</p>
+            </div>
+          </article>
+
+          <article class="menu-item reveal" data-category="dessert">
+            <div class="menu-item__image">
+              <img src="assets/menu-brownie.jpg" alt="Кофе и выпечка" loading="lazy" width="700" height="520">
+            </div>
+            <div class="menu-item__body">
+              <div class="menu-item__top"><h3>Брауни с фундуком</h3><span class="menu-item__price">300 ₽</span></div>
+              <p>Плотный тёмный шоколад, обжаренный фундук и капля соли. Идеально к пур-оверу.</p>
+            </div>
+          </article>
+        </div>
+        <p class="menu__note">Цены указаны за порцию. Сезонные позиции обновляются каждую неделю — спрашивайте бариста о сегодняшнем спешлате.</p>
+      </div>
+    </section>
+
+    <!-- Атмосфера -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 03 / Загляните к нам</p>
+          <h2 class="section__title">Атмосфера <em>Aura</em></h2>
+          <p class="section__lead">Нажмите на фото, чтобы рассмотреть детали поближе.</p>
+        </div>
+
+        <div class="gallery">
+          <button class="gallery__item gallery__item--tall reveal" type="button" data-src="assets/gallery-1.jpg" data-caption="Утренний свет и столики у окна" aria-label="Увеличить фото: утренний свет и столики у окна">
+            <img src="assets/gallery-1.jpg" alt="Интерьер кофейни, столики у окна" loading="lazy" width="900" height="1100">
+            <span class="gallery__caption">Утро у окна</span>
+          </button>
+          <button class="gallery__item reveal" type="button" data-src="assets/gallery-2.jpg" data-caption="Зерно и заварка на барной стойке" aria-label="Увеличить фото: зерно и заварка на барной стойке">
+            <img src="assets/gallery-2.jpg" alt="Кофе и зерно на барной стойке" loading="lazy" width="900" height="700">
+            <span class="gallery__caption">Барная стойка</span>
+          </button>
+          <button class="gallery__item reveal" type="button" data-src="assets/gallery-3.jpg" data-caption="Латте-арт от наших бариста" aria-label="Увеличить фото: латте-арт от наших бариста">
+            <img src="assets/gallery-3.jpg" alt="Чашка кофе с латте-артом" loading="lazy" width="900" height="700">
+            <span class="gallery__caption">Рука мастера</span>
+          </button>
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-src="assets/gallery-4.jpg" data-caption="Тихие углы для долгих разговоров" aria-label="Увеличить фото: тихие углы для долгих разговоров">
+            <img src="assets/gallery-4.jpg" alt="Уютный зал кофейни" loading="lazy" width="1200" height="700">
+            <span class="gallery__caption">Место для встреч</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 04 / Гости о нас</p>
+          <h2 class="section__title">Тёплые слова <em>за чашкой</em></h2>
+        </div>
+
+        <div class="reviews__grid">
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Лучший флэт уайт в районе. Захожу сюда перед работой уже два года — и ни разу не разочаровалась. Очень приятно, что бариста помнят мой заказ».</p>
+            <footer><span class="review-card__avatar" aria-hidden="true">АК</span><div><strong>Анна К.</strong><span>постоянный гость</span></div></footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Пришли на встречу, а задержались на три часа: тихо, светло, розетки везде, а пур-овер с Эфиопией реально пахнет ягодами. Обязательно вернёмся».</p>
+            <footer><span class="review-card__avatar" aria-hidden="true">ДС</span><div><strong>Дмитрий С.</strong><span>работаю рядом</span></div></footer>
+          </blockquote>
+
+          <blockquote class="review-card reveal">
+            <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Снимала здесь небольшую фотосессию и просто влюбилась в интерьер. А чизкейк с малиновым соусом — отдельная причина прийти снова».</p>
+            <footer><span class="review-card__avatar" aria-hidden="true">МЛ</span><div><strong>Мария Л.</strong><span>гость с ноября</span></div></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Бронирование и контакты -->
+    <section class="section contacts" id="contacts">
+      <div class="container contacts__grid">
+        <div class="contacts__info reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> 05 / Ждём вас</p>
+          <h2 class="section__title">Забронируйте <em>свой столик</em></h2>
+          <p class="section__lead">Укажите удобное время — подготовим столик у окна и свежую партию зерна к вашему приходу.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-list__icon" aria-hidden="true">◉</span>
+              <div><strong>Адрес</strong><span>ул. Покровка, 18, Москва</span></div>
+            </li>
+            <li>
+              <span class="contact-list__icon" aria-hidden="true">◷</span>
+              <div><strong>Часы работы</strong><span>Ежедневно, 08:00 — 22:00</span></div>
+            </li>
+            <li>
+              <span class="contact-list__icon" aria-hidden="true">☎</span>
+              <div><strong>Телефон</strong><a href="tel:+74951234567">+7 (495) 123-45-67</a></div>
+            </li>
+          </ul>
+
+          <a class="link-arrow" href="https://yandex.ru/maps/?text=Москва%2C%20ул.%20Покровка%2C%2018" target="_blank" rel="noopener noreferrer">
+            Открыть на карте <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="booking-card reveal" id="booking">
+          <h3 class="booking-card__title">Бронирование столика</h3>
+          <p class="booking-card__sub">Ответим в течение 15 минут в рабочее время.</p>
+
+          <form class="form" id="booking-form" novalidate>
+            <div class="form__field">
+              <label for="name">Ваше имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Например, Анна" required>
+              <span class="form__error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 000-00-00" required>
+                <span class="form__error" id="phone-error" aria-live="polite"></span>
+              </div>
+              <div class="form__field">
+                <label for="guests">Гостей</label>
+                <select id="guests" name="guests">
+                  <option value="1">1 гость</option>
+                  <option value="2" selected>2 гостя</option>
+                  <option value="3">3 гостя</option>
+                  <option value="4">4 гостя</option>
+                  <option value="5+">5 и более</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label for="date">Дата</label>
+                <input id="date" name="date" type="date" required>
+                <span class="form__error" id="date-error" aria-live="polite"></span>
+              </div>
+              <div class="form__field">
+                <label for="time">Время</label>
+                <select id="time" name="time" required>
+                  <option value="">Выберите время</option>
+                  <option value="09:00">09:00</option>
+                  <option value="10:30">10:30</option>
+                  <option value="12:00">12:00</option>
+                  <option value="14:00">14:00</option>
+                  <option value="16:00">16:00</option>
+                  <option value="18:00">18:00</option>
+                  <option value="20:00">20:00</option>
+                </select>
+                <span class="form__error" id="time-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label for="comment">Пожелания <span class="form__optional">необязательно</span></label>
+              <textarea id="comment" name="comment" rows="3" placeholder="Столик у окна, без сквозняка, детский стульчик…"></textarea>
+            </div>
+
+            <button class="btn btn--full" type="submit">Забронировать стол</button>
+            <p class="form__consent">Нажимая кнопку, вы соглашаетесь на обработку данных. Это демо-форма портфолио: заявка не отправляется на сервер.</p>
+            <div class="form__success" id="form-success" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="Aura Coffee — наверх">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M13 24.5c2.2 2 4.4 3 7 3s4.8-1 7-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M15 12.5c0 3.5 1.8 5 5 5s5-1.5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M20 17.5V24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo__text">AURA <small>COFFEE</small></span>
+        </a>
+        <p>Кофе, в котором есть время.<br>Москва, ул. Покровка, 18</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#gallery">Атмосфера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Бронирование</a>
+      </nav>
+
+      <div class="footer__social">
+        <span>Мы в сети</span>
+        <div class="footer__social-links">
+          <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a>
+          <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">VK</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year">2026</span> Aura Coffee. Вымышленный проект для портфолио.</span>
+      <span>Дизайн и разработка · HTML / CSS / JS</span>
+    </div>
+  </footer>
+
+  <!-- Просмотр фото -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Закрыть просмотр">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Предыдущее фото">←</button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Следующее фото">→</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
